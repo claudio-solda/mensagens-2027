@@ -17,7 +17,7 @@ button,a{font:700 1rem Kalam,cursive;border-radius:24px;padding:9px 16px;cursor:
 nav button{background:none;color:#fff;border:2px solid var(--gold)}
 nav button[aria-pressed=true]{background:var(--gold);color:#17171f}
 article{background:var(--paper);color:var(--ink);border-radius:6px;padding:16px 18px;margin-bottom:18px}
-p.m{font-size:1.3rem;line-height:36px;text-align:center;background:repeating-linear-gradient(transparent 0 35px,var(--line) 35px 36px)}
+p.m{white-space:pre-line;font-size:1.3rem;line-height:36px;text-align:center;background:repeating-linear-gradient(transparent 0 35px,var(--line) 35px 36px)}
 p.m b{color:var(--red)}
 .act{display:flex;gap:10px;margin-top:14px}
 .act a{flex:1;background:var(--red);color:#fff}
@@ -28,6 +28,7 @@ p.m b{color:var(--red)}
 <nav id="nav"></nav><div id="list"></div></main>
 <script>
 const M=[
+["Reflexão","Na vida a gente tem que olhar em cinco direções...\n\nFrente, para saber para onde vai.\nAtrás, para lembrar de onde veio.\nBaixo, para não pisar em ninguém.\nPara o lado, para ver quem acompanha em tempos difíceis.\nAcima, para lembrar que Deus existe."],
 ["Amor","Não estarei ao seu lado quando o relógio der 00:00 no dia 31, mas você será o meu primeiro pensamento de 2027. ❤️"],
 ["Amor","Se eu pudesse escolher um presente para 2027, escolheria mais tempo ao seu lado."],
 ["Amor","O ano muda, o calendário muda, mas o lugar que você tem no meu coração continua o mesmo."],
@@ -205,7 +206,7 @@ function show(c){
   list.appendChild(a);
  });
 }
-['Todas','Amor','Família','Fé','Amizade','Filha','Sobrinha','Tia'].forEach(c=>{const b=document.createElement('button');b.textContent=c;b.onclick=()=>show(c);nav.appendChild(b)});
+['Todas','Reflexão','Amor','Família','Fé','Amizade','Filha','Sobrinha','Tia'].forEach(c=>{const b=document.createElement('button');b.textContent=c;b.onclick=()=>show(c);nav.appendChild(b)});
 show('Todas');
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 </script></body></html>
